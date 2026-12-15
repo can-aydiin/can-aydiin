@@ -9,6 +9,7 @@
 
 </div>
 
+
 ## 🙋 About me
 
 - 🎓 Fourth-year Industrial Engineering student at **Istanbul University-Cerrahpaşa**
@@ -16,6 +17,7 @@
 - 📈 Currently working on time-series demand forecasting and data pipelines
 - 🎯 Long-term interests: deep learning and reinforcement learning
 - 💼 Open to Data Science / Machine Learning internship opportunities from Summer 2027
+
 
 ## 🚀 Featured project
 
@@ -26,6 +28,7 @@
 
 `Python` `SQL` `PostgreSQL` `Apache Airflow` `Docker` `XGBoost` `LightGBM` `pandas`
 
+
 ## 🧰 Technical toolbox
 
 | Area | Tools |
@@ -35,10 +38,15 @@
 | Data Engineering | PostgreSQL, Apache Airflow, Docker |
 | Tools | Git, Jupyter, VS Code |
 
+
 ## 📚 Currently learning
 
 - Machine Learning Specialization (Stanford / DeepLearning.AI, Coursera)
 
+<div align="center">
+  
 ## 🤝 Let's connect
 
 Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/muhammedcanaydin) or via [email](mailto:muhammedcanaydin41@gmail.com).
+
+</div>
