@@ -22,7 +22,7 @@
 
 ## Experience
 ### Coca-Cola İçecek — Financial Planning and Analysis Intern
-*May 2026 – Present*
+*May 2026 – Present* <br>
 *Focus: data engineering and data science for financial planning*
 - Built an ETL pipeline with **Python**, **Power Query** and **Power BI** (DAX, data modeling) to automate daily and monthly financial reporting, cutting preparation time by ~50%.
 - Extracted transportation cost data with **SQL** and developed a **Python** regression model (100+ shipment routes) to flag cost outliers and inefficient routes.
