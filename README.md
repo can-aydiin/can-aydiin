@@ -13,10 +13,18 @@
 
 ## About me
 
-- 🎓 Fourth-year Industrial Engineering student at **Istanbul University-Cerrahpaşa**
+- 🎓 Fourth-year Industrial Engineering student at **Istanbul University-Cerrahpasa**
 - 🤖 Focused on applied data analytics/science & machine learning: building end-to-end machine learning systems
 - 🎯 Long-term interests: deep learning and reinforcement learning
 - 💼 Open to Data Science and Machine Learning internship opportunities
+
+<br>
+
+## Experience
+### Coca-Cola İçecek — Financial Planning and Analysis Intern
+- Built an ETL pipeline with **Power Query** and **Power BI** (DAX, data modeling) to automate daily and monthly financial reporting, cutting preparation time by ~50%.
+- Developed a **Python** regression model on transportation costs (100+ shipment routes) to flag cost outliers and inefficient routes.
+- Unified 8 planned and actual financial datasets (500+ SKUs) at month-subchannel-SKU level and performed variance analysis for executive dashboards.
 
 <br>
 
