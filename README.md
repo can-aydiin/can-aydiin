@@ -1,4 +1,4 @@
-<div align="center">
+  <div align="center">
   
 # Hi, I'm Muhammed Can Aydın 👋
 
@@ -14,10 +14,9 @@
 ## About me
 
 - 🎓 Fourth-year Industrial Engineering student at **Istanbul University-Cerrahpaşa**
-- 🤖 Focused on applied data analytics/science & machine learning: building working, end-to-end systems rather than only notebooks
-- 📈 Currently working on time-series demand forecasting and data pipelines
+- 🤖 Focused on applied data analytics/science & machine learning: building end-to-end machine learning systems
 - 🎯 Long-term interests: deep learning and reinforcement learning
-- 💼 Open to Data Science / Machine Learning internship opportunities from Summer 2027
+- 💼 Open to Data Science and Machine Learning internship opportunities
 
 <br>
 
@@ -38,7 +37,7 @@
 |---|---|
 | Languages | Python, SQL |
 | Machine Learning | scikit-learn, XGBoost, LightGBM, pandas, NumPy |
-| Data Engineering | PostgreSQL, Apache Airflow, Docker |
+| Data Engineering | PostgreSQL, MS SQL Server, Apache Airflow, Docker |
 | Tools | Git, Jupyter, VS Code |
 
 <br>
