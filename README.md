@@ -32,7 +32,7 @@
 
 ## Projects
 
-### [Walmart Retail Demand Forecasting](https://github.com/[kullanici-adin]/[repo-adi])
+### [Walmart Retail Demand Forecasting](https://github.com/can-aydiin/walmart-retail-demand-forecast)
 > End-to-end ML pipeline forecasting weekly sales 4 weeks ahead for 3,300+ store-department series.
 > Orchestrated with Apache Airflow, data modeled in PostgreSQL, models built with LightGBM and XGBoost.
 > XGBoost reduced forecast error (WAPE) by about 23% compared to a seasonal baseline.
