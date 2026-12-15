@@ -22,9 +22,11 @@
 
 ## Experience
 ### Coca-Cola İçecek — Financial Planning and Analysis Intern
-- Built an ETL pipeline with **Power Query** and **Power BI** (DAX, data modeling) to automate daily and monthly financial reporting, cutting preparation time by ~50%.
-- Developed a **Python** regression model on transportation costs (100+ shipment routes) to flag cost outliers and inefficient routes.
-- Unified 8 planned and actual financial datasets (500+ SKUs) at month-subchannel-SKU level and performed variance analysis for executive dashboards.
+*May 2026 – Present*
+*Focus: data engineering and data science for financial planning*
+- Built an ETL pipeline with **Python**, **Power Query** and **Power BI** (DAX, data modeling) to automate daily and monthly financial reporting, cutting preparation time by ~50%.
+- Extracted transportation cost data with **SQL** and developed a **Python** regression model (100+ shipment routes) to flag cost outliers and inefficient routes.
+- Unified 8 planned and actual financial datasets (500+ SKUs) at month-subchannel-SKU level using **SQL** and **Python**, and performed variance analysis for executive dashboards.
 
 <br>
 
