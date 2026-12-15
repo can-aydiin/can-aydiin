@@ -11,6 +11,7 @@
 
 <br>
 <br>
+
 ## 🙋 About me
 
 - 🎓 Fourth-year Industrial Engineering student at **Istanbul University-Cerrahpaşa**
@@ -21,6 +22,7 @@
 
 <br>
 <br>
+
 ## 🚀 Featured project
 
 ### [Walmart Retail Demand Forecasting](https://github.com/[kullanici-adin]/[repo-adi])
@@ -32,6 +34,7 @@
 
 <br>
 <br>
+
 ## 🧰 Technical toolbox
 
 | Area | Tools |
@@ -43,11 +46,14 @@
 
 <br>
 <br>
+
 ## 📚 Currently learning
 
 - Machine Learning Specialization (Stanford / DeepLearning.AI, Coursera)
+  
 <br>
 <br>
+
 <div align="center">
   
 ## 🤝 Let's connect
