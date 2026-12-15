@@ -9,7 +9,8 @@
 
 </div>
 
-
+<br>
+<br>
 ## 🙋 About me
 
 - 🎓 Fourth-year Industrial Engineering student at **Istanbul University-Cerrahpaşa**
@@ -18,7 +19,8 @@
 - 🎯 Long-term interests: deep learning and reinforcement learning
 - 💼 Open to Data Science / Machine Learning internship opportunities from Summer 2027
 
-
+<br>
+<br>
 ## 🚀 Featured project
 
 ### [Walmart Retail Demand Forecasting](https://github.com/[kullanici-adin]/[repo-adi])
@@ -28,7 +30,8 @@
 
 `Python` `SQL` `PostgreSQL` `Apache Airflow` `Docker` `XGBoost` `LightGBM` `pandas`
 
-
+<br>
+<br>
 ## 🧰 Technical toolbox
 
 | Area | Tools |
@@ -38,11 +41,13 @@
 | Data Engineering | PostgreSQL, Apache Airflow, Docker |
 | Tools | Git, Jupyter, VS Code |
 
-
+<br>
+<br>
 ## 📚 Currently learning
 
 - Machine Learning Specialization (Stanford / DeepLearning.AI, Coursera)
-
+<br>
+<br>
 <div align="center">
   
 ## 🤝 Let's connect
