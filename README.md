@@ -54,7 +54,7 @@
 
 ## Currently Learning
 
-- Machine Learning Specialization (Stanford / DeepLearning.AI, Coursera)
+- ** Machine Learning Specialization (Stanford / DeepLearning.AI, Coursera) **
   
 <br>
 
