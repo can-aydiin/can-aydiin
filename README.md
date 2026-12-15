@@ -12,7 +12,7 @@
 <br>
 <br>
 
-## 🙋 About me
+## About me
 
 - 🎓 Fourth-year Industrial Engineering student at **Istanbul University-Cerrahpaşa**
 - 🤖 Focused on applied data analytics/science & machine learning: building working, end-to-end systems rather than only notebooks
@@ -23,7 +23,7 @@
 <br>
 <br>
 
-## 🚀 Featured project
+## Projects
 
 ### [Walmart Retail Demand Forecasting](https://github.com/[kullanici-adin]/[repo-adi])
 > End-to-end ML pipeline forecasting weekly sales 4 weeks ahead for 3,300+ store-department series.
@@ -35,7 +35,7 @@
 <br>
 <br>
 
-## 🧰 Technical toolbox
+## Technical Skills
 
 | Area | Tools |
 |---|---|
@@ -47,7 +47,7 @@
 <br>
 <br>
 
-## 📚 Currently learning
+## Currently Learning
 
 - Machine Learning Specialization (Stanford / DeepLearning.AI, Coursera)
   
