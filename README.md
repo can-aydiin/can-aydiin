@@ -1,9 +1,13 @@
+<div align="center">
+  
 # Hi, I'm Muhammed Can Aydın 👋
 
-**Industrial Engineering Student · Aspiring Machine Learning Engineer**
+**Industrial Engineering Student · Data Analytics · Data Science · Machine Learning**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammedcanaydin)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:muhammedcanaydin41@gmail.com)
+
+</div>
 
 ## 🙋 About me
 
