@@ -10,7 +10,6 @@
 </div>
 
 <br>
-<br>
 
 ## About me
 
@@ -20,7 +19,6 @@
 - 🎯 Long-term interests: deep learning and reinforcement learning
 - 💼 Open to Data Science / Machine Learning internship opportunities from Summer 2027
 
-<br>
 <br>
 
 ## Projects
@@ -33,7 +31,6 @@
 `Python` `SQL` `PostgreSQL` `Apache Airflow` `Docker` `XGBoost` `LightGBM` `pandas`
 
 <br>
-<br>
 
 ## Technical Skills
 
@@ -45,13 +42,11 @@
 | Tools | Git, Jupyter, VS Code |
 
 <br>
-<br>
 
 ## Currently Learning
 
 - Machine Learning Specialization (Stanford / DeepLearning.AI, Coursera)
   
-<br>
 <br>
 
 <div align="center">
