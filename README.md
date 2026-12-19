@@ -50,7 +50,7 @@ I build machine learning projects that solve business problems using data scienc
 | Languages | Python, SQL |
 | Machine Learning | scikit-learn, XGBoost, LightGBM, pandas, NumPy |
 | Data Engineering | PostgreSQL, MS SQL Server, Apache Airflow, Docker |
-| Tools | Git, Jupyter, VS Code |
+| Tools | Git, Jupyter, VS Code, Excel, Power BI |
 
 <br>
 
